@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Калькулятор</string>
+    <string name="result_hint">Результат</string>
+    <string name="num1_hint">Первое число</string>
+    <string name="num2_hint">Второе число</string>
+</resources>
